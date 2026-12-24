@@ -4,7 +4,7 @@ I'm a Computer Science undergraduate at IIIT Sri City, working at the intersecti
 
 I enjoy turning complex problems into reliable, scalable, and intelligent software solutions. From designing backend architectures and real-time applications to building LLM-powered workflows, I'm particularly interested in how technology can solve meaningful real-world problems.
 
-I believe in building beyond functionality — focusing on performance, reliability, clean architecture, and user experience.
+I believe in building beyond functionality  focusing on performance, reliability, clean architecture, and user experience.
 
 ---
 
@@ -34,7 +34,7 @@ I believe in building beyond functionality — focusing on performance, reliabil
 
 --- -->
 
-## 🔍 Engineering interests
+<!-- ## 🔍 Engineering interests
 
 - Scalable Backend Architecture & Distributed Systems
 - Generative AI, Agentic AI & LLM-powered Applications
@@ -43,7 +43,7 @@ I believe in building beyond functionality — focusing on performance, reliabil
 - Machine Learning & Data Analytics
 - Open-Source Software Development
 
----
+--- -->
 
 ## 📌 A few things about me
 
